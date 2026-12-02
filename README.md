@@ -18,23 +18,23 @@ This project aims to create a personal portfolio website that introduces me, pre
 4. Proposed Website Pages
 
 Home Page
-- Short introduction and welcome message.
-- Profile picture or personal image.
-- Navigation links to other pages.
+- Short introduction and welcome message
+- Profile picture or personal image
+- Navigation links to other pages
 
 About Page
-- Personal introduction.
-- Educational background.
-- Skills and interests.
+- Personal introduction
+- Educational background
+- Skills and interests
 
 Projects Page
-- Display selected projects and activities.
-- Include images, descriptions, and project details.
+- Display selected projects and activities
+- Include images, descriptions, and project details
 
 Contact Page
-- Contact information.
-- Social media links.
-- Simple contact form.
+- Contact information
+- Social media links
+- Simple contact form
 
 5. Technologies to Be Used
 - HTML5 – Website structure and content.
